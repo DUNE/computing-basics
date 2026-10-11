@@ -21,33 +21,46 @@ Selected consortia members coordinate DUNE computing activities to new members t
 
 DUNE Computing Consortium Coordinator: Michael Kirby (Brookhave National Laboratory)
 
-
-
 <!--
 ## Schedule
 
 The May 2023 DUNE computing training spanned two days: [Indico site](https://indico.fnal.gov/event/59762/timetable/#20230524).
-
 --> 
 
-This is a short 3 hour version of the basics.  We will be adding/offering additional tutorials.  An important recent one is:
+This is a short 3 hour version of the basics which follows the agenda at [Indico 75882](https://indico.fnal.gov/event/75882/).
+
+We will be adding/offering additional tutorials.  An important recent one is:
 
 [The LArSoft tutorial at CERN, February 3-7, 2025](https://indico.cern.ch/event/1461779/) password on the [tutorials page](https://wiki.dunescience.org/wiki/Computing_tutorials)
 
 [Also check out the longer list of DUNE computing tutorials](https://wiki.dunescience.org/wiki/Computing_tutorials) (collaborators only)
 
-### Workshop Introduction Video from December 2024
+### Workshop Welcome and Introduction Video from September 2026
 
 <!--
 The session will be captured on video a placed here after the workshop for asynchronous study.
 A similar session from May 2022 was captured for your asynchronous review.
 -->
 
+<!--
+01-DUNE_Computing_Unicamp_20260912-Welcome.mp4 https://youtu.be/J2QcIQc_dlw
+-->
+
+<center>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/J2QcIQc_dlw" title="01-DUNE_Computing_Unicamp_20260912-Welcome" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</center>
+
+[Link to Full Unicamp 2026 Video Playlist](https://www.youtube.com/playlist?list=PLeEzdJBclJ6I)
+
+<!--
 <center>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Yfa5SQlc8yM" title="DUNE Computing Tutorial Dec 2024 Introduction" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </center>
+-->
 
-## People you will meet today
+Archive: earlier version:  [DUNE Computing Tutorial Dec 2024 Introduction](https://youtu.be/Yfa5SQlc8yM)
+
+## People you will meet in the version of the training
 
 - Heidi Schellman (Oregon State) and Dave DeMuth (Valley City State University)  the training coordinators
 - Nilay Bostan (Marmara University, Türkiye)
@@ -56,7 +69,7 @@ A similar session from May 2022 was captured for your asynchronous review.
 - Aaron Higuera (Rice) - Data Collection Manager and Production Lead
 - Gavin S. Davies (Mississippi) - DUNE Global Software Technical Lead
 
-[slides from Dave DeMuth](https://docs.google.com/presentation/d/1h9T9U2wYeICoCtuXq8ol7tAUohyKMRUhmOQsViqZ3PI/edit?usp=sharing)
+[Slides on the Unicamp participant demographics](https://docs.google.com/presentation/d/1h9T9U2wYeICoCtuXq8ol7tAUohyKMRUhmOQsViqZ3PI/edit?usp=sharing)
 
 ## Basic setup reminder
 

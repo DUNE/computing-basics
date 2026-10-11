@@ -15,15 +15,35 @@ keypoints:
 
 {% include 03-data-management.toc.md %}
 
-## Session Video
+#### Workshop Data Search Video from September 2026
 
-<!--The session will be captured on video a placed here after the workshop for asynchronous study.-->
+<center>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/pPmMlQZ-bgA" title="05-DUNE_Computing_Unicamp_20260912-Data-Search" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</center>
+
+[Link to Full Unicamp 2026 Video Playlist](https://www.youtube.com/playlist?list=PLeEzdJBclJ6I)
+
+<!--
+05-DUNE_Computing_Unicamp_20260912-Data-Search.mp4 https://youtu.be/pPmMlQZ-bgA 
+-->
+
+Session materials associated with Dr. Higuero's Data Search presentation can be found on [Indico 75882](https://indico.fnal.gov/event/75882/).
+
+<!--
+## Session Video from December 2024
+-->
+
+<!--The session will be captured on video a placed here after the workshop for asynchronous study.
 
 The session video on December 10, 2024 was captured for your asynchronous review. 
 
 <center>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/BGDdeflZDUs" title="DUNE Computing Tutorial Dec 2024 Data Management" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </center>
+-->
+
+Archive of an earlier version of a data management training: [DUNE Computing Tutorial Dec 2024 Data Management](https://youtu.be/BGDdeflZDUs)
+
 
 <!--
 #### Live Notes
