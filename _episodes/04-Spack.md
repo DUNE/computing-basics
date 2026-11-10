@@ -32,12 +32,18 @@ Spack is a tool to handle the software product setup operation.
 You can get spack going with our minimal implementation
 
 ~~~
-. /cvmfs/dune.opensciencegrid.org/dune-spack/spack-develop-fermi/setup-env.sh
+. /cvmfs/dune.opensciencegrid.org/spack/setup-env.sh
 spack env activate dune-prototype
 ~~~
 {: .language-bash}
 
+Use [the Al9 setup example]({{ site.baseurl }}/al9_setup.html) for a more complete setup experience.
+
 This sets up the file and job management packages (metacat, rucio, justin) and a version of root that can do streaming transfers.  It is useful for end stage tuple analysis. 
+
+It now also sets up a version of larsoft. 
+
+## What is in spack? 
 
 You can list what is available in that environment via
 
@@ -49,13 +55,7 @@ spack find
 Which lists packages like this:
 
 ~~~
--- linux-almalinux9-x86_64_v2 / %c,cxx=gcc@12.5.0 ---------------
-cmake@3.31.8               libffi@3.4.8          openssl@3.3.3    root@6.28.12
-davix@0.8.10               libjpeg-turbo@3.0.4   patchelf@0.17.2  rust@1.85.0
-ftgl@2.4.0                 libpng@1.6.47         pcre@8.45        unuran@1.8.1
-ifdhc@2.8.0                lz4@1.10.0            postgresql@15.8  vdt@0.4.6
-ifdhc-config@2.8.0         ninja@1.13.0          python@3.9.15    xrootd@5.6.9
-intel-tbb-oneapi@2021.9.0  nlohmann-json@3.11.3  re2c@3.1         xxhash@0.8.3
+{% include spack_find_Nov2026.md %}
 ~~~
 {: .output}
 
@@ -85,7 +85,7 @@ You can use it with released code and your own fcls.  To modify you need to try 
 
 You can find tools for building/developing code [here](https://wiki.dunescience.org/wiki/Spack_Tools)
 
-## A more flexible environment with more packages but you have to make choices of versions
+<!-- ## A more flexible environment with more packages but you have to make choices of versions
 
 An older instance with more packages and more flexibility is here: [AL9 setup]({{ site.baseurl }}/al9_setup)
 
@@ -121,7 +121,7 @@ Now you have to choose. I would go with 'v3'.  You can either use the hash or th
 > spack load geant4/5pqylh6. # changed my mind and used the hash for v2
 > ~~~
 > {: .language-bash}
-{: .callout}
+{: .callout} -->
 
 <!-- 
 > ## Exercise 3
